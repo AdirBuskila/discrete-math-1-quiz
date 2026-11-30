@@ -1,0 +1,6 @@
+{
+ "course": "functions",
+ "verdict": "agree",
+ "method": "blind re-solve of tools/raw/_blind_course_functions.json (no keys) by a fresh refuter subagent, compared with course_dump.js --compare; every own key also recomputed by tools/verify/needhelp/functions/check.py",
+ "notes": ["Refuter flags on order items with two valid orders (cardinality C03-Q2, C04-Q3) fixed by forcing the order with 'בנוסף'; logic C05-Q3 scope reading matches the key; cardinality C04-Q4 distractor d is false (the irrationals contain no interval), refuter's doubt rejected."]
+}

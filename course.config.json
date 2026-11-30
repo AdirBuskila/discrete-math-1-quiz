@@ -1,7 +1,7 @@
 {
   "slug": "discrete-math-1",
-  "titleHe": "בדידה 1",
-  "descriptionHe": "תרגול מבחנים - בדידה 1",
+  "titleHe": "מתמטיקה בדידה למדעי המחשב",
+  "descriptionHe": "תרגול מבחנים - מתמטיקה בדידה למדעי המחשב (לשעבר: בדידה 1)",
   "accent": "#f472b6",
   "accent2": "#7c3aed",
   "sourceFolder": "C:/Users/Adir/Desktop/BSC/שנה א/סמסטר א/בדידה",
@@ -157,11 +157,25 @@
   ],
   "needHelp": [
     {
+      "id": "logic",
+      "titleHe": "לוגיקה ושיטות הוכחה",
+      "icon": "🧠",
+      "topic": "logic_propositional",
+      "entryLabelHe": "צריך עזרה בלוגיקה ובשיטות הוכחה?"
+    },
+    {
       "id": "induction",
       "titleHe": "אינדוקציה",
       "icon": "📈",
       "topic": "induction",
       "entryLabelHe": "צריך עזרה באינדוקציה?"
+    },
+    {
+      "id": "sets",
+      "titleHe": "קבוצות וקבוצת חזקה",
+      "icon": "🧺",
+      "topic": "sets_power_set",
+      "entryLabelHe": "צריך עזרה בקבוצות?"
     },
     {
       "id": "relations",
@@ -171,11 +185,11 @@
       "entryLabelHe": "צריך עזרה ביחסים?"
     },
     {
-      "id": "number_theory",
-      "titleHe": "תורת המספרים וחשבון מודולרי",
-      "icon": "🔢",
-      "topic": "modular_fermat_wilson",
-      "entryLabelHe": "צריך עזרה בתורת המספרים ובחשבון מודולרי?"
+      "id": "functions",
+      "titleHe": "פונקציות",
+      "icon": "🔁",
+      "topic": "functions",
+      "entryLabelHe": "צריך עזרה בפונקציות?"
     },
     {
       "id": "counting",
@@ -183,6 +197,20 @@
       "icon": "🎲",
       "topic": "combinatorics",
       "entryLabelHe": "צריך עזרה בספירה ובסכומים?"
+    },
+    {
+      "id": "number_theory",
+      "titleHe": "תורת המספרים וחשבון מודולרי",
+      "icon": "🔢",
+      "topic": "modular_fermat_wilson",
+      "entryLabelHe": "צריך עזרה בתורת המספרים ובחשבון מודולרי?"
+    },
+    {
+      "id": "cardinality",
+      "titleHe": "עוצמות",
+      "icon": "♾️",
+      "topic": "cardinality_sets",
+      "entryLabelHe": "צריך עזרה בעוצמות?"
     }
   ],
   "storePrefix": "discrete-math-1",

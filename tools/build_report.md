@@ -1,4 +1,4 @@
-# Build report - בדידה 1 (open engine)
+# Build report - מתמטיקה בדידה למדעי המחשב (open engine)
 
 - Raw exam files: **15**
 - **Final questions: 242**
