@@ -13,12 +13,16 @@ SIM_PATHS = ["tools/verify/needhelp"]
 # same order, names and icons as course.config.json "needHelp". The guided levels are C01.. in every course, so a
 # video id is the course letter + the level number: I03 = induction/C03, K05 = counting/C05.
 COURSES = [
+    ("logic", "לוגיקה ושיטות הוכחה", "🧠"),
     ("induction", "אינדוקציה", "📈"),
+    ("sets", "קבוצות וקבוצת חזקה", "🧺"),
     ("relations", "יחסי שקילות וסדר", "🕸️"),
-    ("number_theory", "תורת המספרים וחשבון מודולרי", "🔢"),
+    ("functions", "פונקציות", "🔁"),
     ("counting", "ספירה וסכומים", "🎲"),
+    ("number_theory", "תורת המספרים וחשבון מודולרי", "🔢"),
+    ("cardinality", "עוצמות", "♾️"),
 ]
-LETTER = {"I": "induction", "R": "relations", "N": "number_theory", "K": "counting"}
+LETTER = {"L": "logic", "S": "sets", "F": "functions", "C": "cardinality", "I": "induction", "R": "relations", "N": "number_theory", "K": "counting"}
 
 BONUS_GOAL = {}
 
