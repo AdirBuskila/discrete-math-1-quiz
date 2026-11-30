@@ -18,3 +18,15 @@ svg.ind-dom .ind-cross{stroke:#fb7185;stroke-width:9;fill:none;stroke-linecap:ro
 .ind-lines.small .ind-line{font-size:32px}
 .ind-big{font-size:42px;direction:ltr;text-align:center}
 .ind-stack{display:flex;flex-direction:column;align-items:center;gap:30px;width:100%}
+
+/* number rows (shift): what leaves and what enters a sum with moving bounds */
+.ind-shift{display:flex;flex-direction:column;gap:14px;direction:ltr}
+.ind-srow{display:flex;align-items:center;gap:18px}
+.ind-slab{min-width:150px;text-align:right;font-size:30px;font-weight:700;color:var(--brand);direction:rtl}
+.ind-scells{display:flex;gap:8px}
+.ind-sc{position:relative;width:var(--c);height:64px;border:2px solid var(--line);border-radius:12px;background:var(--card);
+  display:flex;align-items:center;justify-content:center;font-family:"Cambria Math",serif;font-size:34px}
+.ind-sc.nil{border:none;background:none}
+.ind-mk{position:absolute;inset:-5px;border-radius:14px;border:5px solid}
+.ind-mk.out{border-color:var(--bad);background:rgba(251,113,133,.18)}
+.ind-mk.in{border-color:var(--ok);background:rgba(52,211,153,.18)}

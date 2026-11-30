@@ -1,0 +1,69 @@
+/* functions widgets (w_functions.py): arrow diagram, value table, flow, growth curves. Every class is prefixed fn- */
+svg.fn-map,svg.fn-cur{overflow:visible;flex:none}
+svg.fn-map .fn-set{fill:rgba(255,255,255,.04);stroke:#c9cdf0;stroke-width:3}
+svg.fn-map .fn-cap{font-family:"Cambria Math",serif;font-style:italic;font-size:36px;fill:var(--muted);text-anchor:middle}
+svg.fn-map .fn-node{fill:var(--card);stroke:#c9cdf0;stroke-width:3}
+svg.fn-map .fn-nl{font-family:"Cambria Math",serif;font-size:32px;fill:var(--ink);text-anchor:middle}
+svg.fn-map .fn-e{fill:none;stroke:#c9cdf0;stroke-width:3.4}
+svg.fn-map .fn-eh{fill:none;stroke:#2dd4bf;stroke-width:7}
+svg.fn-map .fn-ex{fill:none;stroke:#fb7185;stroke-width:6;stroke-dasharray:11 7}
+svg.fn-map .fn-ring{fill:none;stroke:#fbbf24;stroke-width:5}
+svg.fn-map .fn-g{fill:rgba(45,212,191,.28);stroke:#2dd4bf;stroke-width:5}
+svg.fn-map .fn-rr{fill:rgba(251,113,133,.18);stroke:#fb7185;stroke-width:5;stroke-dasharray:9 6}
+svg.fn-map .fn-imf{fill:rgba(45,212,191,.08);stroke:#2dd4bf;stroke-width:4;stroke-dasharray:3 9}
+
+/* value table */
+table.fn-tab{border-collapse:separate;border-spacing:0;font-size:34px;background:var(--card2);border:1px solid var(--line);
+  border-radius:14px;overflow:hidden;direction:ltr}
+table.fn-tab th,table.fn-tab td{padding:6px 26px;text-align:center;border-bottom:1px solid var(--line)}
+table.fn-tab thead th{color:var(--muted);font-weight:600}
+table.fn-tab tbody tr:last-child>*{border-bottom:none}
+.fn-tw{position:relative;display:inline-block}
+table.fn-tab thead tr{height:60px}
+table.fn-tab tbody tr{height:58px;box-sizing:border-box}
+.fn-bar{position:absolute;left:3px;right:3px;border-radius:9px;background:rgba(251,191,36,.20);
+  box-shadow:0 0 0 3px #fbbf24 inset;pointer-events:none}
+
+/* flow: x -> f -> u -> g -> v */
+.fn-flow{display:flex;flex-direction:row;align-items:center;justify-content:center;gap:16px;direction:ltr;flex-wrap:wrap}
+.fn-box{font-size:42px;padding:8px 22px;border-radius:14px;background:var(--card2);border:2px solid #c9cdf0;direction:ltr}
+.fn-box.f{border-color:var(--brand2);background:rgba(56,189,248,.12)}
+.fn-box.v{font-family:"Cambria Math",serif}
+.fn-arr{font-size:44px;color:var(--muted)}
+
+/* numbered steps */
+.fn-steps{display:flex;flex-direction:column;gap:14px;width:100%;direction:rtl}
+.fn-step{display:flex;flex-direction:row;align-items:center;gap:18px;font-size:34px;line-height:1.4;background:var(--card2);
+  border:1px solid var(--line);border-radius:14px;padding:8px 20px}
+.fn-sn{flex:none;width:44px;height:44px;border-radius:50%;background:var(--brand);color:#0a0c18;font-weight:700;font-size:28px;
+  display:flex;align-items:center;justify-content:center}
+.fn-st{direction:rtl;text-align:right}
+
+/* growth curves */
+svg.fn-cur .fn-plot{fill:rgba(255,255,255,.03);stroke:var(--line);stroke-width:2}
+svg.fn-cur .fn-grid{stroke:var(--line);stroke-width:1.5}
+svg.fn-cur .fn-tk{font-family:"Cambria Math",serif;font-size:26px;fill:var(--muted);text-anchor:middle}
+svg.fn-cur .fn-tk.r{text-anchor:end}
+svg.fn-cur .fn-cv{fill:none;stroke-width:7;stroke-linejoin:round;stroke-linecap:round}
+svg.fn-cur .c0{stroke:#38bdf8}
+svg.fn-cur .c1{stroke:#fbbf24}
+svg.fn-cur .c2{stroke:#fb7185}
+svg.fn-cur .c3{stroke:#2dd4bf}
+svg.fn-cur .fn-cross{stroke:#eaedff;stroke-width:3;stroke-dasharray:8 8}
+.fn-leg{display:flex;flex-direction:row;gap:16px;justify-content:center;direction:ltr}
+.fn-lg{font-size:34px;padding:4px 18px;border-radius:12px;border:3px solid;background:var(--card2)}
+.fn-lg.c0{border-color:#38bdf8}.fn-lg.c1{border-color:#fbbf24}.fn-lg.c2{border-color:#fb7185}.fn-lg.c3{border-color:#2dd4bf}
+
+/* layout helpers */
+.fn-stack{display:flex;flex-direction:column;align-items:center;gap:22px;width:100%}
+.fn-row{display:flex;flex-direction:row;align-items:center;justify-content:center;gap:34px;width:100%;direction:ltr}
+.fn-big{font-size:42px;direction:ltr;text-align:center}
+.fn-med{font-size:36px;direction:ltr;text-align:center}
+.fn-chip{font-size:33px;padding:8px 20px;border-radius:14px;background:var(--card2);border:1px solid var(--line);direction:rtl}
+.fn-chip.ok{border-color:var(--ok);color:var(--ok)}
+.fn-chip.bad{border-color:var(--bad);color:var(--bad)}
+.fn-cap2{font-size:32px;color:var(--muted);direction:rtl;text-align:center}
+.fn-ladder{display:flex;flex-direction:row;flex-wrap:wrap;gap:10px 8px;justify-content:center;align-items:center;direction:ltr;
+  font-size:38px;max-width:1040px}
+.fn-lr{padding:4px 16px;border-radius:12px;background:var(--card2);border:2px solid #c9cdf0}
+.fn-ll{color:var(--muted);font-size:34px}

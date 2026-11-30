@@ -1,0 +1,80 @@
+/* cardinality widgets (w_cardinality.py). Every class is prefixed cd- */
+svg.cd-svg{overflow:visible;flex:none;direction:ltr}
+.cd-svg .cd-box{fill:var(--card);stroke:#c9cdf0;stroke-width:2.5}
+.cd-svg .cd-it{font-family:"Cambria Math",serif;font-size:32px;fill:var(--ink);text-anchor:middle}
+.cd-svg .cd-dots{font-family:"Cambria Math",serif;font-size:40px;fill:var(--muted);text-anchor:middle}
+.cd-svg .cd-nm{font-family:"Cambria Math","Segoe UI",serif;font-size:30px;fill:var(--muted)}
+.cd-svg .cd-arrow{stroke:var(--brand);stroke-width:4}
+.cd-svg .cd-badring{fill:rgba(251,113,133,.14);stroke:var(--bad);stroke-width:5}
+.cd-svg .cd-tk{font-family:"Cambria Math",serif;font-size:26px;fill:var(--muted);text-anchor:middle}
+.cd-svg .cd-ev{font-family:"Cambria Math",serif;font-size:26px;fill:var(--ink);text-anchor:middle}
+.cd-svg .cd-axis{stroke:#c9cdf0;stroke-width:3}
+.cd-svg .cd-rn{font-family:"Cambria Math","Segoe UI",serif;font-size:30px;fill:var(--ink)}
+.cd-svg .cd-rn.ok{fill:var(--ok)}
+.cd-svg .cd-rn.bad{fill:var(--bad)}
+.cd-svg .cd-rn.key{fill:var(--brand)}
+.cd-svg .cd-seg{stroke:#c9cdf0;stroke-width:12;stroke-linecap:butt}
+.cd-svg .cd-seg.ok{stroke:var(--ok)}
+.cd-svg .cd-seg.bad{stroke:var(--bad)}
+.cd-svg .cd-seg.key{stroke:var(--brand)}
+.cd-svg .cd-tip{fill:#c9cdf0}
+.cd-svg .cd-tip.ok{fill:var(--ok)}
+.cd-svg .cd-tip.bad{fill:var(--bad)}
+.cd-svg .cd-tip.key{fill:var(--brand)}
+.cd-svg .cd-end{fill:var(--bg);stroke:#c9cdf0;stroke-width:5}
+.cd-svg .cd-end.cl{fill:#c9cdf0}
+.cd-svg .cd-end.ok{stroke:var(--ok)}
+.cd-svg .cd-end.ok.cl{fill:var(--ok)}
+.cd-svg .cd-end.bad{stroke:var(--bad)}
+.cd-svg .cd-end.bad.cl{fill:var(--bad)}
+.cd-svg .cd-end.key{stroke:var(--brand)}
+.cd-svg .cd-end.key.cl{fill:var(--brand)}
+.cd-svg .cd-link{stroke:var(--brand2);stroke-width:3}
+.cd-svg .cd-pt{fill:var(--brand2)}
+.cd-svg .cd-dot{fill:#c9cdf0}
+.cd-svg .cd-hot{fill:rgba(45,212,191,.35);stroke:var(--brand);stroke-width:4}
+.cd-svg .cd-band{stroke:rgba(56,189,248,.28);stroke-width:46;stroke-linecap:round}
+.cd-svg .cd-path{fill:none;stroke:var(--warn);stroke-width:4}
+
+/* a list with positions */
+.cd-seq{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;direction:ltr}
+.cd-cell{position:relative;display:flex;flex-direction:column;align-items:center;gap:4px;min-width:84px}
+.cd-ix{font-size:24px;color:var(--muted);direction:ltr}
+.cd-v{display:flex;align-items:center;justify-content:center;min-width:80px;height:70px;box-sizing:border-box;padding:0 10px;
+  font-size:36px;border:2px solid var(--line);border-radius:14px;background:var(--card);font-family:"Cambria Math",serif}
+.cd-ringc{position:absolute;left:-5px;top:-5px;width:calc(100% + 10px);height:calc(100% + 10px);box-sizing:border-box;
+  border:5px solid var(--warn);border-radius:16px}
+
+/* nested boxes */
+.cd-nestw{position:relative;direction:ltr;flex:none}
+.cd-nest{position:relative;margin-left:auto;margin-right:auto;box-sizing:border-box;display:flow-root}
+.cd-nr{position:absolute;left:0;top:0;width:100%;height:100%;box-sizing:border-box;border:5px solid var(--brand2);border-radius:24px;
+  background:rgba(56,189,248,.06)}
+.cd-nest .cd-nest .cd-nr{border-color:var(--brand);background:rgba(45,212,191,.07)}
+.cd-nest .cd-nest .cd-nest .cd-nr{border-color:var(--warn);background:rgba(251,191,36,.07)}
+.cd-nl{position:absolute;left:22px;top:12px;font-size:36px;direction:ltr;white-space:nowrap}
+.cd-nc{position:absolute;left:0;top:0;width:100%;height:100%;display:flex;align-items:center;justify-content:center;
+  font-size:34px;direction:ltr;padding-top:36px;box-sizing:border-box}
+
+/* the diagonal table */
+.cd-dg{display:grid;direction:ltr;align-items:center;row-gap:8px;font-size:34px;background:var(--card2);border:1px solid var(--line);
+  border-radius:16px;padding:14px 16px;flex:none}
+.cd-dl{font-family:"Cambria Math",serif;text-align:right;padding-right:12px;font-size:32px;white-space:nowrap;color:var(--ink)}
+.cd-dl.key{color:var(--brand);font-weight:700}
+.cd-dh{text-align:center;font-family:"Cambria Math",serif;color:var(--muted);font-size:28px}
+.cd-dc{position:relative;display:flex;align-items:center;justify-content:center;height:60px;font-family:"Cambria Math",serif;
+  font-size:36px;font-weight:700}
+.cd-dc.dim{color:var(--muted);font-weight:400}
+.cd-dc.new{color:var(--brand)}
+.cd-dc .cd-ringc{border-radius:12px}
+.cd-rule{grid-column:1 / -1;height:3px;background:var(--line);border-radius:2px;margin:6px 0}
+
+/* plain helpers (own copies: other courses' widget files are never edited or relied on) */
+.cd-stack{display:flex;flex-direction:column;align-items:center;gap:22px;width:100%;direction:ltr}
+.cd-row{display:flex;flex-direction:row;align-items:center;justify-content:center;gap:26px;width:100%;direction:ltr}
+.cd-big{font-size:42px;direction:ltr;text-align:center}
+.cd-chip{font-size:32px;padding:10px 22px;border-radius:14px;background:var(--card2);border:1px solid var(--line);direction:rtl;
+  text-align:center;max-width:1020px}
+.cd-chip.ok{border-color:var(--ok);color:var(--ok)}
+.cd-chip.bad{border-color:var(--bad);color:var(--bad)}
+.cd-chip.key{border-color:var(--brand);color:var(--ink)}

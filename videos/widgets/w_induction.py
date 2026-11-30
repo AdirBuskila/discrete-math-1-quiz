@@ -63,3 +63,22 @@ def lines(pfx, rows, cls=""):
         out.append(f'<div id="{pfx}-{id_}" class="ind-line h">{t}<span class="ind-m">${tex}$</span></div>')
     out.append("</div>")
     return "".join(out)
+
+
+def shift(pfx, rows, lo, hi, cell=78):
+    """rows of consecutive numbers on one number line lo..hi (each value in its own column), to show what leaves and
+    what enters a sum when n grows. rows: [(rid, label_html, values)]. Ids: {pfx}-{rid} the row (hidden),
+    {pfx}-{rid}-o<v> a red "leaves" mark on value v, {pfx}-{rid}-i<v> a green "enters" mark (both hidden)."""
+    out = [f'<div class="ind-shift" id="{pfx}" style="--c:{cell}px">']
+    for rid, label, values in rows:
+        vals = set(values)
+        out.append(f'<div class="ind-srow h" id="{pfx}-{rid}"><span class="ind-slab">{label}</span><span class="ind-scells">')
+        for v in range(lo, hi + 1):
+            if v in vals:
+                out.append(f'<span class="ind-sc">{v}<i id="{pfx}-{rid}-o{v}" class="ind-mk out h"></i>'
+                           f'<i id="{pfx}-{rid}-i{v}" class="ind-mk in h"></i></span>')
+            else:
+                out.append('<span class="ind-sc nil"></span>')
+        out.append('</span></div>')
+    out.append('</div>')
+    return "".join(out)

@@ -1,0 +1,94 @@
+/* sets widgets (w_sets.py): Venn, written-out sets, power set, tiles, pairs, lattice, proof lines. Prefix st- */
+svg.st-venn{overflow:visible;flex:none}
+svg.st-venn .st-u{fill:rgba(255,255,255,.03);stroke:var(--line);stroke-width:3}
+svg.st-venn .st-c{fill:none;stroke:#c9cdf0;stroke-width:4}
+svg.st-venn .st-reg.ok{fill:rgba(45,212,191,.42)}
+svg.st-venn .st-reg.bad{fill:rgba(251,113,133,.42)}
+svg.st-venn .st-nm{font-family:"Cambria Math",serif;font-style:italic;font-size:40px;fill:var(--ink);text-anchor:middle}
+svg.st-venn .st-um{font-size:30px;fill:var(--muted)}
+svg.st-venn .st-el{font-family:"Cambria Math",serif;font-size:32px;fill:var(--ink);text-anchor:middle}
+
+.st-row{display:flex;flex-direction:row;align-items:center;justify-content:center;gap:30px;width:100%;direction:ltr}
+.st-col{display:flex;flex-direction:column;align-items:center;gap:20px;direction:ltr}
+.st-cap2{font-size:32px;color:var(--ink);direction:rtl;text-align:center}
+
+/* a set written out */
+.st-bag{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 12px;direction:ltr;font-size:40px;max-width:1040px}
+.st-br{font-family:"Cambria Math",serif;color:var(--muted);font-size:38px}
+.st-br.big{font-size:84px;line-height:.9;font-weight:300}
+.st-slot{position:relative;display:inline-flex;padding-top:36px}
+.st-ch{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;border-radius:14px;background:var(--card2);
+  border:1px solid var(--line);font-size:40px}
+.st-in{display:inline-flex;align-items:center;gap:6px;border:2px solid var(--brand2);border-radius:14px;padding:4px 10px}
+.st-in .st-ch{border:none;background:none;padding:2px 6px}
+.st-n{position:absolute;left:50%;top:0;margin-left:-20px;width:40px;height:40px;border-radius:50%;background:var(--brand);
+  color:#0a0c18;font-size:26px;display:flex;align-items:center;justify-content:center}
+.st-xx{position:absolute;left:0;right:0;top:50%;height:5px;margin-top:10px;background:var(--bad);border-radius:3px}
+
+/* power set rows */
+.st-subs{display:flex;flex-direction:column;gap:14px;direction:ltr;align-items:stretch}
+.st-sr{display:flex;flex-direction:row;align-items:center;gap:14px;font-size:36px}
+.st-sz{width:44px;height:44px;border-radius:50%;background:var(--card2);border:1px solid var(--line);display:flex;
+  align-items:center;justify-content:center;font-size:26px;color:var(--muted);flex:none}
+.st-sc{position:relative;padding:6px 16px;border-radius:12px;background:var(--card2);border:1px solid var(--line)}
+.st-ring{position:absolute;left:-5px;right:-5px;top:-5px;bottom:-5px;border:4px solid var(--warn);border-radius:15px}
+
+/* in/out table */
+.st-ch2{display:flex;flex-direction:column;direction:ltr;font-size:32px;background:var(--card2);border:1px solid var(--line);
+  border-radius:14px;padding:6px 16px}
+.st-tr{display:grid;grid-template-columns:repeat(var(--n),70px) 230px;align-items:center;height:50px}
+.st-hd{height:56px;border-bottom:2px solid var(--line)}
+.st-th{text-align:center}
+.st-td{text-align:center;font-weight:700}
+.st-td.y{color:var(--ok)}
+.st-td.n{color:var(--bad)}
+.st-rs{text-align:left;padding-left:18px}
+
+/* element tiles */
+.st-tiles{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 12px;direction:ltr;max-width:1040px}
+.st-tw{display:flex;flex-direction:column;align-items:center;gap:6px}
+.st-tile{position:relative;min-width:76px;height:76px;padding:0 6px;box-sizing:border-box;border-radius:14px;background:var(--card2);
+  border:2px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:36px}
+.st-k{position:absolute;left:0;top:0;width:100%;height:100%;border-radius:12px;box-sizing:border-box;border:5px solid transparent}
+.st-k.must{background:rgba(52,211,153,.30);border-color:var(--ok)}
+.st-k.forb{background:rgba(251,113,133,.30);border-color:var(--bad)}
+.st-k.free{background:rgba(251,191,36,.22);border-color:var(--warn)}
+.st-cap{font-size:24px;font-weight:700;direction:rtl;white-space:nowrap}
+.st-cap.must{color:var(--ok)}
+.st-cap.forb{color:var(--bad)}
+.st-cap.free{color:var(--warn)}
+
+/* Cartesian product grid */
+.st-pg{position:relative;display:grid;grid-template-columns:70px repeat(var(--nc),140px);--rh:62px;--cw:140px;direction:ltr;
+  font-size:34px;background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:8px;row-gap:0}
+.st-ph{height:62px;display:flex;align-items:center;justify-content:center;color:var(--muted)}
+.st-pc{height:62px;display:flex;align-items:center;justify-content:center;position:relative;z-index:1}
+.st-band{position:absolute;left:8px;right:8px;height:58px;margin-top:2px;border-radius:10px;border:3px solid var(--warn);background:rgba(251,191,36,.10)}
+.st-band.v{top:8px;bottom:8px;left:auto;right:auto;width:132px;height:auto;margin:0 0 0 4px}
+
+/* exponent lattice */
+svg.st-lat{overflow:visible;flex:none}
+svg.st-lat .st-dot{fill:#9aa0cf}
+svg.st-lat .st-dr{fill:none;stroke:var(--warn);stroke-width:5}
+svg.st-lat .st-lb{fill:rgba(45,212,191,.20);stroke:var(--brand);stroke-width:4}
+svg.st-lat .st-ax{font-family:"Cambria Math",serif;font-size:22px;fill:var(--muted);text-anchor:middle}
+svg.st-lat .st-al{font-style:italic;font-size:28px;fill:var(--ink)}
+
+/* proof lines: Hebrew sentences with inline math, one per row */
+.st-lines{display:flex;flex-direction:column;gap:12px;width:100%;direction:rtl}
+.st-ln{display:flex;flex-direction:row;align-items:baseline;gap:18px;font-size:33px;line-height:1.4;background:var(--card2);
+  border:1px solid var(--line);border-radius:14px;padding:8px 18px}
+.st-lines.small .st-ln{font-size:29px;padding:6px 16px}
+.st-tag{flex:none;min-width:70px;color:var(--brand);font-weight:700;font-size:28px}
+.st-lt{direction:rtl;text-align:right}
+.st-claim{display:flex;flex-direction:row-reverse;align-items:center;justify-content:flex-start;gap:20px;font-size:36px;
+  direction:ltr;background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:8px 22px;width:100%;box-sizing:border-box}
+.st-cm{flex:1;text-align:left}
+.st-vd{font-size:40px;font-weight:700;width:48px;text-align:center}
+.st-vd.ok{color:var(--ok)}
+.st-vd.bad{color:var(--bad)}
+.st-why{direction:rtl;font-size:28px;color:var(--muted)}
+.st-big{font-size:42px;direction:ltr;text-align:center}
+
+.st-bag.sm,.st-bag.sm .st-ch{font-size:32px}
+.st-bag.sm .st-br.big{font-size:70px}

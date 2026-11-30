@@ -1,0 +1,46 @@
+/* counting widgets (w_counting.py): every class is prefixed kt- */
+.kt-wrap{display:flex;flex-direction:column;align-items:center;gap:20px;width:100%}
+.kt-cap{font-size:32px;color:var(--muted);direction:rtl}
+.kt-slots{display:flex;flex-direction:row;align-items:flex-end;justify-content:center;gap:10px;direction:ltr}
+.kt-slot{display:flex;flex-direction:column;align-items:center;gap:8px;flex:none}
+.kt-pos{font-size:24px;color:var(--muted);direction:rtl;white-space:nowrap}
+.kt-box{width:100px;height:100px;box-sizing:border-box;border:3px solid #c9cdf0;border-radius:14px;display:flex;
+  align-items:center;justify-content:center;font-family:"Cambria Math",serif;font-size:50px;background:var(--card)}
+.kt-box.fix{border-color:var(--brand);background:rgba(45,212,191,.14)}
+.kt-op{font-size:48px;color:var(--muted);padding-bottom:24px;flex:none}
+.kt-eq{font-size:44px;direction:ltr;text-align:center}
+.kt-stack{display:flex;flex-direction:column;align-items:center;gap:34px;width:100%}
+.kt-chips{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;direction:ltr;max-width:1000px}
+.kt-chip{position:relative;display:inline-flex;min-width:72px;padding:0 12px;height:72px;box-sizing:border-box;align-items:center;
+  justify-content:center;border:2px solid #c9cdf0;border-radius:12px;font-family:"Cambria Math",serif;font-size:36px;
+  background:var(--card)}
+.kt-chip b{position:relative;font-weight:400;color:var(--ink)}
+.kt-in{position:absolute;inset:-4px;border-radius:13px;border:5px solid var(--ok);background:rgba(52,211,153,.25)}
+.kt-out{position:absolute;inset:-4px;border-radius:13px;border:5px solid var(--bad);background:rgba(251,113,133,.18);
+  background-image:linear-gradient(135deg,transparent calc(50% - 3px),var(--bad) calc(50% - 3px),var(--bad) calc(50% + 3px),transparent calc(50% + 3px))}
+.kt-fr{position:absolute;inset:-4px;border-radius:13px;border:4px dashed var(--warn)}
+.kt-objs{display:flex;gap:20px;align-items:center;justify-content:center;direction:ltr}
+.kt-obj{display:flex;gap:6px;padding:8px;border-radius:14px;border:3px solid transparent}
+.kt-obj.blk{border-color:var(--brand);background:rgba(45,212,191,.10)}
+.kt-c{display:inline-flex;width:80px;height:80px;box-sizing:border-box;align-items:center;justify-content:center;
+  border:2px solid #c9cdf0;border-radius:10px;font-family:"Cambria Math",serif;font-size:44px;background:var(--card)}
+.kt-terms{display:flex;flex-wrap:wrap;gap:6px 14px;justify-content:center;align-items:center;direction:ltr;
+  font-size:40px;max-width:1000px}
+.kt-sb{display:flex;flex-direction:column;gap:16px;align-items:center}
+.kt-sbrow{display:flex;align-items:center;gap:30px}
+.kt-sbcells{display:flex;align-items:center;gap:4px;direction:ltr}
+.kt-star{font-size:44px;color:var(--warn);width:46px;text-align:center}
+.kt-bar{display:inline-block;width:7px;height:60px;border-radius:4px;background:var(--brand);margin:0 10px}
+.kt-note{font-size:34px;direction:ltr;unicode-bidi:isolate;color:var(--ink)}
+.kt-tab{border-collapse:separate;border-spacing:0;background:var(--card2);border:1px solid var(--line);border-radius:14px;
+  direction:rtl;font-size:32px}
+.kt-tab th,.kt-tab td{padding:10px 26px;text-align:center;border-bottom:1px solid var(--line);white-space:nowrap}
+.kt-tab thead th{color:var(--muted);font-weight:600}
+.kt-tab tbody tr:last-child>*{border-bottom:none}
+.kt-venn{display:block}
+.kt-vc{fill:rgba(45,212,191,.08);stroke:#c9cdf0;stroke-width:3}
+.kt-vc.vB{fill:rgba(56,189,248,.08)}
+.kt-vc.vC{fill:rgba(251,191,36,.07)}
+.kt-vn{font-family:"Segoe UI",sans-serif;font-size:30px;fill:var(--muted)}
+.kt-vt{font-family:"Cambria Math",serif;font-size:38px;fill:#fff}
+.kt-big{font-size:42px;direction:ltr;text-align:center}

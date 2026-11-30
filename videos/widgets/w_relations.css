@@ -1,0 +1,41 @@
+/* relations widgets (w_relations.py): matrix, digraph, classes, Hasse diagram. Every class is prefixed rl- */
+svg.rl-mat,svg.rl-dg,svg.rl-hs{overflow:visible;flex:none}
+svg.rl-mat .rl-cell{fill:rgba(255,255,255,.03);stroke:var(--line);stroke-width:2}
+svg.rl-mat .rl-hd{font-family:"Cambria Math",serif;font-size:32px;fill:var(--muted);text-anchor:middle}
+svg.rl-mat .rl-ax{font-family:"Cambria Math",serif;font-style:italic;font-size:22px;fill:var(--muted);text-anchor:middle}
+svg.rl-mat .rl-diag{fill:rgba(56,189,248,.16);stroke:#38bdf8;stroke-width:3}
+svg.rl-mat .rl-blk{fill:rgba(45,212,191,.10);stroke:#2dd4bf;stroke-width:5}
+svg.rl-mat .rl-dot{fill:#2dd4bf}
+svg.rl-mat .rl-dot.rl-add{fill:#fbbf24}
+svg.rl-mat .rl-ring{fill:none;stroke:#fbbf24;stroke-width:5}
+svg.rl-mat .rl-miss{fill:rgba(251,113,133,.12);stroke:#fb7185;stroke-width:4;stroke-dasharray:9 6}
+
+svg .rl-node{fill:var(--card);stroke:#c9cdf0;stroke-width:3}
+svg .rl-nl{font-family:"Cambria Math",serif;font-size:34px;fill:var(--ink);text-anchor:middle}
+svg .rl-nhi{fill:none;stroke:#fbbf24;stroke-width:5}
+svg.rl-dg .rl-el{fill:none;stroke:#c9cdf0;stroke-width:3.2}
+svg.rl-dg .rl-eh{fill:#c9cdf0}
+svg.rl-dg .rl-eadd .rl-el{stroke:#fbbf24}
+svg.rl-dg .rl-eadd .rl-eh{fill:#fbbf24}
+svg.rl-dg .rl-ehi .rl-el{stroke:#2dd4bf;stroke-width:7}
+svg.rl-dg .rl-ehi .rl-eh{fill:#2dd4bf}
+svg.rl-dg .rl-emiss .rl-el{stroke:#fb7185;stroke-width:4;stroke-dasharray:10 7}
+svg.rl-dg .rl-emiss .rl-eh{fill:#fb7185}
+svg.rl-hs .rl-hl{stroke:#c9cdf0;stroke-width:3.5}
+svg.rl-hs .rl-hlhi{stroke:#2dd4bf;stroke-width:8}
+
+/* equivalence classes: one box of chips per class */
+.rl-classes{display:flex;flex-wrap:wrap;justify-content:center;gap:22px;direction:ltr;max-width:1040px}
+.rl-cls{display:flex;flex-direction:column;align-items:center;gap:8px;border:3px solid #2dd4bf;border-radius:22px;
+  background:rgba(45,212,191,.08);padding:10px 16px}
+.rl-cname{font-size:30px;color:var(--muted);direction:ltr}
+.rl-chips{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.rl-chip{font-family:"Cambria Math",serif;font-size:34px;min-width:46px;text-align:center;background:var(--card);
+  border:1px solid var(--line);border-radius:12px;padding:2px 10px}
+
+/* layout helpers */
+.rl-row{display:flex;flex-direction:row;align-items:center;justify-content:center;gap:40px;width:100%}
+.rl-col{display:flex;flex-direction:column;align-items:center;gap:22px;width:100%}
+.rl-big{font-size:40px;direction:ltr;text-align:center}
+.rl-cap{font-size:30px;color:var(--muted);direction:rtl;text-align:center}
+.rl-stem{font-size:33px;line-height:1.5;direction:rtl;text-align:right;width:100%}
