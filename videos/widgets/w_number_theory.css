@@ -1,0 +1,40 @@
+/* number-theory widgets (w_number_theory.py): step lines, power tables, residue clock, Wilson pairs, phi grid.
+   Every class is prefixed nt- */
+.nt-lines{display:flex;flex-direction:column;gap:14px;width:100%;align-items:stretch}
+.nt-line{display:flex;flex-direction:row-reverse;align-items:center;justify-content:flex-start;gap:22px;font-size:36px}
+.nt-tag{direction:rtl;min-width:110px;text-align:right;font-size:29px;font-weight:700;color:var(--brand);flex:none}
+.nt-m{direction:ltr;unicode-bidi:isolate}
+.nt-h{direction:rtl;unicode-bidi:isolate;text-align:right}
+.nt-lines.small .nt-line{font-size:31px}
+.nt-lines.small .nt-tag{font-size:27px;min-width:96px}
+.nt-big{font-size:42px;direction:ltr;text-align:center}
+.nt-stack{display:flex;flex-direction:column;align-items:center;gap:28px;width:100%}
+.nt-note{font-size:30px;color:var(--muted);direction:rtl;text-align:center}
+
+/* a^k mod n table */
+table.nt-pow{border-collapse:separate;border-spacing:0;font-size:36px;background:var(--card2);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+table.nt-pow th,table.nt-pow td{position:relative;padding:8px 18px;text-align:center;min-width:44px}
+table.nt-pow th{color:var(--muted);font-weight:600;font-size:30px;border-right:1px solid var(--line)}
+table.nt-pow tr:first-child>*{border-bottom:1px solid var(--line);color:var(--muted)}
+table.nt-pow .nt-ring{position:absolute;left:3px;right:3px;top:3px;height:calc(200% - 6px);border-radius:10px;border:4px solid #fbbf24}
+table.nt-pow .nt-one{position:absolute;left:5px;right:5px;top:5px;bottom:5px;border-radius:9px;background:rgba(45,212,191,.30)}
+table.nt-pow td>span{position:relative}
+
+/* residue clock */
+svg.nt-clock{overflow:visible;flex:none}
+svg.nt-clock .nt-rim{fill:none;stroke:var(--line);stroke-width:4}
+svg.nt-clock .nt-dot{fill:var(--card);stroke:#c9cdf0;stroke-width:3}
+svg.nt-clock .nt-dhi{fill:rgba(45,212,191,.22);stroke:var(--brand);stroke-width:6}
+svg.nt-clock .nt-arc{fill:none;stroke:#fbbf24;stroke-width:7;stroke-linecap:round}
+.nt-num{font-family:"Cambria Math",serif;font-size:36px;fill:var(--ink);text-anchor:middle}
+
+/* Wilson pairs */
+svg.nt-pairs{overflow:visible;flex:none}
+svg.nt-pairs .nt-parc{fill:none;stroke:var(--brand);stroke-width:5}
+svg.nt-pairs .nt-self{fill:none;stroke:#fbbf24;stroke-width:5}
+.nt-tile{fill:var(--card);stroke:#c9cdf0;stroke-width:2.5}
+
+/* phi grid */
+svg.nt-grid{overflow:visible;flex:none}
+svg.nt-grid .nt-ok{fill:rgba(45,212,191,.35);stroke:var(--brand);stroke-width:4}
+svg.nt-grid .nt-no{fill:rgba(251,113,133,.12);stroke:rgba(251,113,133,.6);stroke-width:2}
