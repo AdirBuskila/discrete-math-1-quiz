@@ -1,0 +1,20 @@
+/* induction widgets (w_induction.py): dominoes and proof lines. Every class is prefixed ind- */
+svg.ind-dom{overflow:visible;flex:none}
+svg.ind-dom .ind-floor{stroke:var(--muted);stroke-width:3}
+svg.ind-dom .ind-d{fill:#eaedff;stroke:#0a0c18;stroke-width:3}
+svg.ind-dom .ind-d.fell{fill:#2dd4bf}
+svg.ind-dom .ind-pip{fill:#0a0c18}
+svg.ind-dom .ind-hi{fill:none;stroke:#fbbf24;stroke-width:5}
+svg.ind-dom .ind-lab{font-family:"Cambria Math",serif;font-style:italic;font-size:30px;fill:var(--ink);text-anchor:middle}
+svg.ind-dom .ind-arrow{stroke:#fbbf24;stroke-width:8;fill:none}
+svg.ind-dom .ind-head{fill:#fbbf24}
+svg.ind-dom .ind-cross{stroke:#fb7185;stroke-width:9;fill:none;stroke-linecap:round}
+
+/* proof lines: a Hebrew tag on the right, the math (LTR) on the left */
+.ind-lines{display:flex;flex-direction:column;gap:14px;width:100%;align-items:stretch}
+.ind-line{display:flex;flex-direction:row-reverse;align-items:center;justify-content:flex-start;gap:22px;font-size:36px}
+.ind-tag{direction:rtl;min-width:110px;text-align:right;font-size:30px;font-weight:700;color:var(--brand);flex:none}
+.ind-m{direction:ltr;unicode-bidi:isolate}
+.ind-lines.small .ind-line{font-size:32px}
+.ind-big{font-size:42px;direction:ltr;text-align:center}
+.ind-stack{display:flex;flex-direction:column;align-items:center;gap:30px;width:100%}
