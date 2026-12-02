@@ -43,6 +43,10 @@ function boot(opts = {}) {
   const scripts = [...window.document.querySelectorAll("script[src]")]
     .map(s => s.getAttribute("src")).filter(s => !/^(https?:)?\/\//.test(s)).map(s => s.split("?")[0]);
   for (const f of scripts) {
+    if (f === "video-ui.js" && opts.fakeYoutube) {   // test only: pretend the first N videos of the manifest are on YouTube
+      let n = 0;
+      for (const c of window.VIDEO_COURSE.courses) for (const v of c.videos) if (n < opts.fakeYoutube && !v.youtube) { v.youtube = "TestId" + String(n).padStart(5, "0"); n++; }
+    }
     if (f === "learn.js" && !fs.existsSync(path.join(ROOT, f))) continue;   // no briefs built yet
     try { window.eval(fs.readFileSync(path.join(ROOT, f), "utf8")); }
     catch (e) { errors.push(`eval ${f}: ${e.message}`); }
@@ -126,7 +130,7 @@ console.log("1. boot");
   const A = boot();
   const B = A.window.OPEN_BANK;
   assert(B && Array.isArray(B.questions) && B.questions.length > 0, "OPEN_BANK loaded with questions: " + QS.length);
-  const SCRIPTS = ["questions.js", "learn.js", "courses.js", "normalize.js", "steps.js", "aiprompt.js", "navurl.js", "app.js", "feedback.js", "course-ui.js"];
+  const SCRIPTS = ["questions.js", "learn.js", "courses.js", "normalize.js", "steps.js", "aiprompt.js", "navurl.js", "app.js", "feedback.js", "videos.js", "video-ui.js", "course-ui.js"];
   assert(A.scripts.join() === SCRIPTS.join(), "scripts: " + A.scripts.join(", "));
   assert(A.doc.documentElement.getAttribute("dir") === "rtl", "page is dir=rtl");
   assert(B.meta.course.storePrefix === CFG.storePrefix, `bank meta storePrefix == course.config.json (${CFG.storePrefix})`);
@@ -656,6 +660,67 @@ console.log("10. feedback links");
     assert(!!cl && new RegExp(`טעות בשאלה ${NH[0].id}-L\\d+-Q1$`).test(mailParts(cl).subject), "course question has a report link with course-level-index id: " + (cl && mailParts(cl).subject));
   }
   assert(A.errors.length === 0 && A2.errors.length === 0, "no errors");
+}
+
+/* 8c. video course ("🎬 קורס וידאו": videos.js from tools/video/build_manifest.py + video-ui.js).
+   Works in both states: (a) no YouTube ids in the manifest -> every video entry hidden, the app looks as before;
+   (b) with ids (here: fake ids injected into the first 2 videos before video-ui.js runs, see boot({fakeYoutube})). */
+console.log("8c. video course");
+{
+  const VKEY = `${CFG.storePrefix}_video_v1`;
+  const A = boot(), w = A.window, VC = w.VIDEO_COURSE;
+  const manifest = VC.courses.flatMap(c => (c.videos || []).map(v => Object.assign({ cid: c.id }, v)));
+  const real = manifest.filter(v => v.youtube);
+  assert(A.scripts.includes("videos.js") && A.scripts.includes("video-ui.js"), "index.html loads videos.js and video-ui.js");
+  assert(manifest.length > 0, `videos.js has ${manifest.length} videos (${real.length} with a YouTube id)`);
+  const lv = c => (((w.COURSES || {})[c] || {}).levels || []);
+  assert(manifest.every(v => lv(v.cid).some(L => L.id === v.level)), "every video maps to a guided level of its course");
+  if (!real.length) {
+    assert(A.$$(".vid-entry").length > 0 && A.$$(".vid-entry").every(el => el.style.display === "none"), "(a) no ids: all video entries (button + promo card) are hidden");
+    assert(w.VIDEO_UI.lessonButtons(manifest[0].level, manifest[0].cid) === "", "(a) no ids: lesson buttons are empty");
+    const E = boot({ search: `?video=${manifest[0].id}` });
+    assert(!E.visible(E.$("#vidPlayView")) && !E.visible(E.$("#screen-video")) && E.errors.length === 0, "(a) ?video=<ID> without ids does nothing, no errors");
+  }
+  // (b) fake ids on the first 2 videos
+  const N = 2, B = boot({ fakeYoutube: N }), bw = B.window, all = (bw.VIDEO_UI && bw.VIDEO_UI.all) || [];
+  assert(all.length === N + real.length && all.slice(0, N).every((v, i) => v.id === manifest[i].id), `(b) with ids: ${N} fake ids -> exactly those videos are listed`);
+  assert(B.$$(".vid-entry").every(el => el.style.display !== "none"), "(b) video entries visible");
+  B.click(B.$("#vidEntry"));
+  assert(B.visible(B.$("#screen-video")) && B.visible(B.$("#vidListView")), "(b) header entry opens the video list");
+  assert(B.$$("#vidCourses .vid-row").length === all.length && B.$$("#vidCourses .vid-row").every((r, i) => r.dataset.vid === all[i].id), `(b) video list shows exactly the ${all.length} published videos`);
+  const first = all[0];
+  B.click(B.$(`.vid-row[data-vid="${first.id}"]`));
+  const ifr = B.$("#vidFrame iframe");
+  assert(B.visible(B.$("#vidPlayView")) && !!ifr && ifr.getAttribute("src").startsWith(`https://www.youtube-nocookie.com/embed/${first.youtube}`), "(b) row opens the youtube-nocookie player");
+  assert(B.$("#vidPrev").disabled && !B.$("#vidNext").disabled, "(b) first video: prev disabled, next enabled");
+  B.click(B.$("#vidNext"));
+  assert(B.$("#vidHead").textContent.includes(all[1].id), "(b) next -> second video");
+  B.click(B.$("#vidWatchBtn"));
+  const st = JSON.parse(bw.localStorage.getItem(VKEY) || "{}");
+  assert(st.watched && st.watched[all[1].id], `(b) watched mark saved in ${VKEY}`);
+  B.click(B.$("#vidLevel"));
+  assert(B.visible(B.$("#screen-course")) && B.visible(B.$("#crsLessonView")), `(b) ${all[1].id} -> practice opens its guided lesson`);
+  const lb = B.$$("#crsLesson .vid-open").map(b => b.dataset.vid);
+  assert(lb.includes(all[1].id), `(b) lesson shows its video button (${lb.join()})`);
+  B.click(B.$(`#crsLesson .vid-open[data-vid="${all[1].id}"]`));
+  assert(B.visible(B.$("#vidPlayView")) && B.$("#vidBack").textContent.includes("לשיעור"), "(b) lesson button opens the player");
+  B.click(B.$("#vidBack"));
+  assert(B.visible(B.$("#crsLessonView")), "(b) back from the player returns to the lesson");
+  bw.VIDEO_UI.openVideo(first.id);
+  B.click(B.$("#brandHome"));
+  assert(!B.visible(B.$("#screen-video")) && B.visible(B.$("#screen-start")), "(b) brand click from the player goes home");
+  // unpublished videos stay invisible
+  const unpub = manifest.filter(v => !all.some(a => a.id === v.id));
+  if (unpub.length) {
+    const U = unpub[0];
+    assert(!B.$(`.vid-row[data-vid="${U.id}"]`) && !bw.VIDEO_UI.lessonButtons(U.level, U.cid).includes(`data-vid="${U.id}"`), `(b) unpublished ${U.id} (${unpub.length} of them) has no list row and no lesson button`);
+    const E = boot({ search: `?video=${U.id}`, fakeYoutube: N });
+    assert(!E.visible(E.$("#vidPlayView")) && E.errors.length === 0, `(b) ?video=${U.id} (unpublished) does not open the player, no errors`);
+  }
+  const D = boot({ search: `?video=${first.id}`, fakeYoutube: N });
+  assert(D.visible(D.$("#vidPlayView")) && D.$("#vidHead").textContent.includes(first.id), "(b) ?video=<ID> deep link opens the player");
+  const errs = [...D.errors, ...A.errors, ...B.errors];
+  assert(errs.length === 0, "video course: no errors" + (errs.length ? ": " + errs.join(" | ") : ""));
 }
 
 // fenced code blocks in the built bank must all be dir=ltr
