@@ -683,7 +683,8 @@ console.log("8c. video course");
   }
   // (b) fake ids on the first 2 videos
   const N = 2, B = boot({ fakeYoutube: N }), bw = B.window, all = (bw.VIDEO_UI && bw.VIDEO_UI.all) || [];
-  assert(all.length === N + real.length && all.slice(0, N).every((v, i) => v.id === manifest[i].id), `(b) with ids: ${N} fake ids -> exactly those videos are listed`);
+  const nFake = Math.min(N, manifest.length - real.length);   // fakes only go into videos that have no real id yet
+  assert(all.length === nFake + real.length && (real.length > 0 || all.slice(0, N).every((v, i) => v.id === manifest[i].id)), `(b) with ids: ${nFake} fake + ${real.length} real ids -> exactly those videos are listed`);
   assert(B.$$(".vid-entry").every(el => el.style.display !== "none"), "(b) video entries visible");
   B.click(B.$("#vidEntry"));
   assert(B.visible(B.$("#screen-video")) && B.visible(B.$("#vidListView")), "(b) header entry opens the video list");

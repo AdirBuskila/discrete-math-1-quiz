@@ -11,49 +11,57 @@ window.VIDEO_COURSE = {
      "id": "L01",
      "level": "C01",
      "title": "פסוקים וקשרים לוגיים",
-     "minutes": 6
+     "minutes": 6,
+     "youtube": "VeWxO8rTfHs"
     },
     {
      "id": "L02",
      "level": "C02",
      "title": "טבלאות אמת, טאוטולוגיה וסתירה",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "smWQwHF4CC0"
     },
     {
      "id": "L03",
      "level": "C03",
      "title": "שקילות לוגית וחוקי דה-מורגן",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "b2WWe3lY6sg"
     },
     {
      "id": "L04",
      "level": "C04",
      "title": "צורות נורמליות: DNF ו-CNF",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "TN5ZU2cfK2Q"
     },
     {
      "id": "L05",
      "level": "C05",
      "title": "כמתים ושלילת טענות",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "70f9gZvpmQw"
     },
     {
      "id": "L06",
      "level": "C06",
      "title": "שיטות הוכחה וקונטרה-פוזיטיב",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "m0xyq7iOGw4"
     },
     {
      "id": "L07",
      "level": "C07",
      "title": "מחלקים, ראשוניים, gcd ו-lcm",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "WViVtlBZCq0"
     },
     {
      "id": "L08",
      "level": "C08",
      "title": "בוס: שאלות מבחן",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "or8_v-XlrN8"
     }
    ]
   },
@@ -66,55 +74,64 @@ window.VIDEO_COURSE = {
      "id": "I01",
      "level": "C01",
      "title": "הרעיון: דומינו",
-     "minutes": 7
+     "minutes": 7,
+     "youtube": "Bbqodu_eeuU"
     },
     {
      "id": "I02",
      "level": "C02",
      "title": "כותבים P(k+1) ובודקים בסיס",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "EciEOJomEis"
     },
     {
      "id": "I03",
      "level": "C03",
      "title": "זהויות סכום: מפרקים איבר אחרון",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "2G916SBMvhY"
     },
     {
      "id": "I04",
      "level": "C04",
      "title": "סכומים שהגבולות שלהם תלויים ב-n",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "Jfa1jfJjijo"
     },
     {
      "id": "I05",
      "level": "C05",
      "title": "סכומי שברים",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "gr8yjC1uyEU"
     },
     {
      "id": "I06",
      "level": "C06",
      "title": "אי-שוויונות",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "5AUB0IJvBJo"
     },
     {
      "id": "I07",
      "level": "C07",
      "title": "התחלקות",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "0yOlvDjbVbM"
     },
     {
      "id": "I08",
      "level": "C08",
      "title": "הוכחה שלמה וטעויות נפוצות",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "6TUN0FYA4LU"
     },
     {
      "id": "I09",
      "level": "C09",
      "title": "בוס: שאלות מבחן אמיתיות",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "_-D3iEjmDG8"
     }
    ]
   },
@@ -127,49 +144,57 @@ window.VIDEO_COURSE = {
      "id": "S01",
      "level": "C01",
      "title": "שייכות, הכלה והקבוצה הריקה",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "TvXmPumalno"
     },
     {
      "id": "S02",
      "level": "C02",
      "title": "פעולות על קבוצות ודיאגרמת ון",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "JYkm66sTO3Y"
     },
     {
      "id": "S03",
      "level": "C03",
      "title": "זהויות, דה-מורגן ומרדף איברים",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "QPQAWBZKmDQ"
     },
     {
      "id": "S04",
      "level": "C04",
      "title": "קבוצת החזקה",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "mcUBvm-ZaCo"
     },
     {
      "id": "S05",
      "level": "C05",
      "title": "ספירת תתי-קבוצות עם תנאי",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "_V42RXK9mGI"
     },
     {
      "id": "S06",
      "level": "C06",
      "title": "מכפלה קרטזית וחישובי גודל",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "lht2T4Iylmo"
     },
     {
      "id": "S07",
      "level": "C07",
      "title": "קונטרה-פוזיטיב בטענות על קבוצות",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "Q1Ekp-f1j8g"
     },
     {
      "id": "S08",
      "level": "C08",
      "title": "בוס: שאלות מבחן אמיתיות",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "hehHlaMeOdk"
     }
    ]
   },
@@ -182,43 +207,50 @@ window.VIDEO_COURSE = {
      "id": "R01",
      "level": "C01",
      "title": "שלוש התכונות",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "30V_87V0Nh4"
     },
     {
      "id": "R02",
      "level": "C02",
      "title": "מחלקות שקילות וקבוצת מנה",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "VLRoJiUYz2c"
     },
     {
      "id": "R03",
      "level": "C03",
      "title": "חלוקות וגודל היחס",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "SorkOeSIBpw"
     },
     {
      "id": "R04",
      "level": "C04",
      "title": "יחסים חשבוניים ומחלקות",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "cOSTfuAGBkM"
     },
     {
      "id": "R05",
      "level": "C05",
      "title": "הוכחת יחס שקילות",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "LxmTdEBma_0"
     },
     {
      "id": "R06",
      "level": "C06",
      "title": "שקילות מול סדר, וספירה",
-     "minutes": 7
+     "minutes": 7,
+     "youtube": "pBQmyjElem8"
     },
     {
      "id": "R07",
      "level": "C07",
      "title": "בוס: שאלות מבחן אמיתיות",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "FUMHoFZ5YOo"
     }
    ]
   },
@@ -231,49 +263,57 @@ window.VIDEO_COURSE = {
      "id": "F01",
      "level": "C01",
      "title": "מהי פונקציה: תחום, טווח ותמונה",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "JejpvlAByxo"
     },
     {
      "id": "F02",
      "level": "C02",
      "title": "פונקציה חד-חד-ערכית",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "pQrzaP02LUc"
     },
     {
      "id": "F03",
      "level": "C03",
      "title": "פונקציה על",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "y_weokgz8bQ"
     },
     {
      "id": "F04",
      "level": "C04",
      "title": "פונקציה הפיכה והפונקציה ההפוכה",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "Zpp5iDbaG3I"
     },
     {
      "id": "F05",
      "level": "C05",
      "title": "הרכבת פונקציות",
-     "minutes": 6
+     "minutes": 6,
+     "youtube": "nq4M5wRixKc"
     },
     {
      "id": "F06",
      "level": "C06",
      "title": "ספירת פונקציות עם תנאים",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "dr5Lmzd1Opo"
     },
     {
      "id": "F07",
      "level": "C07",
      "title": "קצב גדילה של פונקציות",
-     "minutes": 6
+     "minutes": 6,
+     "youtube": "wrjeKfAhtT8"
     },
     {
      "id": "F08",
      "level": "C08",
      "title": "בוס: שאלות מבחן בפונקציות",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "36C1t0VbsTw"
     }
    ]
   },
@@ -286,55 +326,64 @@ window.VIDEO_COURSE = {
      "id": "K01",
      "level": "C01",
      "title": "עקרון הכפל, עקרון החיבור ומשלים",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "2GOs3--1TqA"
     },
     {
      "id": "K02",
      "level": "C02",
      "title": "סדר בלי חזרות: תמורות",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "RqLM5VicBig"
     },
     {
      "id": "K03",
      "level": "C03",
      "title": "בחירה בלי סדר: תתי-קבוצות",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "NV4XUEMgjwE"
     },
     {
      "id": "K04",
      "level": "C04",
      "title": "פונקציות, יחסים וסדרות עולות",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "0711q3lNWzQ"
     },
     {
      "id": "K05",
      "level": "C05",
      "title": "בלוקים, סמיכות וסדר יחסי",
-     "minutes": 3
+     "minutes": 3,
+     "youtube": "e7IzG6-5bQc"
     },
     {
      "id": "K06",
      "level": "C06",
      "title": "הכלה והדחה",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "6eNup9AuJMU"
     },
     {
      "id": "K07",
      "level": "C07",
      "title": "כוכבים וקווים: פתרונות של משוואה",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "WQehB1V4By8"
     },
     {
      "id": "K08",
      "level": "C08",
      "title": "סכומי בינום ו-O",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "waHvlQcgNxE"
     },
     {
      "id": "K09",
      "level": "C09",
      "title": "בוס: שאלות מבחן אמיתיות",
-     "minutes": 6
+     "minutes": 6,
+     "youtube": "EfETkMi1Puo"
     }
    ]
   },
@@ -347,49 +396,57 @@ window.VIDEO_COURSE = {
      "id": "N01",
      "level": "C01",
      "title": "שאריות וצמצום חזקות",
-     "minutes": 6
+     "minutes": 6,
+     "youtube": "geO3wPPWQBk"
     },
     {
      "id": "N02",
      "level": "C02",
      "title": "משפט פרמה הקטן",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "wjtsXgi6yFU"
     },
     {
      "id": "N03",
      "level": "C03",
      "title": "צמצום מעריך מודולו p-1",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "Y700bLL0tgI"
     },
     {
      "id": "N04",
      "level": "C04",
      "title": "הראו ש-p מחלק חזקה פחות 1",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "2v-HjLIwT2E"
     },
     {
      "id": "N05",
      "level": "C05",
      "title": "משפט וילסון ועצרת",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "9RbQj8z8vo4"
     },
     {
      "id": "N06",
      "level": "C06",
      "title": "פונקציית אוילר",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "GSzBgabLhEo"
     },
     {
      "id": "N07",
      "level": "C07",
      "title": "ראשוני משותף ו-gcd",
-     "minutes": 6
+     "minutes": 6,
+     "youtube": "PIBQTaXYu_s"
     },
     {
      "id": "N08",
      "level": "C08",
      "title": "בוס: שאלות מבחן מקצה לקצה",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "IQwTLjuROEs"
     }
    ]
   },
@@ -402,37 +459,43 @@ window.VIDEO_COURSE = {
      "id": "C01",
      "level": "C01",
      "title": "שוויון עוצמות: התאמה חח״ע ועל",
-     "minutes": 7
+     "minutes": 7,
+     "youtube": "oiiZrzuC-Xo"
     },
     {
      "id": "C02",
      "level": "C02",
      "title": "קבוצות בנות מנייה",
-     "minutes": 6
+     "minutes": 6,
+     "youtube": "psZ7AO6efss"
     },
     {
      "id": "C03",
      "level": "C03",
      "title": "סנדוויץ׳: קנטור-שרדר-ברנשטיין",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "y6S2BWPHHS0"
     },
     {
      "id": "C04",
      "level": "C04",
      "title": "עוצמת הרצף: קטעים והממשיים",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "4RFWOaQ_0cE"
     },
     {
      "id": "C05",
      "level": "C05",
      "title": "האלכסון של קנטור ומשפט קנטור",
-     "minutes": 6
+     "minutes": 6,
+     "youtube": "ota7QG5cPAM"
     },
     {
      "id": "C06",
      "level": "C06",
      "title": "בוס: שאלות מבחן אמיתיות",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "spQQEmREv0w"
     }
    ]
   }
